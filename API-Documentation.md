@@ -65,6 +65,7 @@ http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
 
 ### 返回示例
 返回主页面：
+```json
     ｛
         "error_code": 0,
         data:｛
@@ -74,8 +75,9 @@ http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
             "last_login_at": "0",
         ｝
     ｝
-
+```
 返回注册页面：
+```json
     {
         "error_code": 0,
         data: {
@@ -83,3 +85,4 @@ http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
             "authority": 1,
         }
     }
+```
