@@ -58,28 +58,28 @@ http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
 
 ### 返回参数说明
  - 如果用户授权：
-     - 如果用户已经注册：返回http://www.jupiter.com/home（主页面）
-     - 如果用户未注册：返回http://www.jupiter.com/registration_page（注册页面）
+     - 如果用户已经注册：返回http://www.jupiter.com/home （主页面）
+     - 如果用户未注册：返回http://www.jupiter.com/registration_page （注册页面）
  - 如果用户不授权：
      - 重定向到http://www.jupiter.com/login_page （登录页面）
 
 ### 返回示例
 返回主页面：
-｛
-    "error_code": 0,
-    data:｛
-        "uid": 000000001,
-        "username": zscd,
-        "authority": 1,
-        "last_login_at": "0",
+    ｛
+        "error_code": 0,
+        data:｛
+            "uid": 000000001,
+            "username": zscd,
+            "authority": 1,
+            "last_login_at": "0",
+        ｝
     ｝
-｝
 
 返回注册页面：
-{
-    "error_code": 0,
-    data: {
-        "openid": "offered_by_wechat",
-        "authority": 1,
+    {
+        "error_code": 0,
+        data: {
+            "openid": "offered_by_wechat",
+            "authority": 1,
+        }
     }
-}
