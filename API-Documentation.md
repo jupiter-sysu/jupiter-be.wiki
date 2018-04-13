@@ -19,6 +19,7 @@
 
 ### 请求方式
  - GET
+
 ### 参数
  | 参数名 | 必选 | 说明 |
  | :-- | :-- | :-- |
@@ -28,17 +29,57 @@
  | scope | 是 | 应用授权作用域，拥有多个作用域用逗号（,）分隔，网页应用目前仅填写snsapi_login |
  | state | 否 | 用于保持请求和回调的状态，授权请求后原样带回给第三方。该参数可用于防止csrf攻击（跨站请求伪造攻击），建议第三方带上该参数，可设置为简单的随机数加session进行校验 |
 
-注：redirect_uri应重定向到后端，由后端进行逻辑判断后再重定向到主页面或注册页面。
-
-### 返回示例
-返回微信二维码扫描页面，用户确认后由后端进行重定向。
+注：redirect_uri应重定向到后端，由后端进行逻辑判断后返回主页面或注册页面，对应接口为「微信登录重定向」，redirect_uri为http://www.jupiter.com/api/v1/wechat_jump_page
 
 ### 返回参数说明
-如果用户已经注册：重定向到
-http://www.jupiter.com/home （主页面）
-
-如果用户未注册：重定向到
-http://www.jupiter.com/registration_page （注册页面）
+此处为微信接口，由微信开发平台返回code和state到后端。
 
 ### 备注
 微信官方文档：https://open.weixin.qq.com/cgi-bin/showdocument?action=dir_list&t=resource/res_list&verify=1&id=open1419316505&token=&lang=zh_CN
+
+***
+
+## 微信登录重定向
+
+### 简要描述
+ - 使用微信登录后，根据数据库中是否有该用户的信息，判断重定向的路径。
+
+### 请求URL
+http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
+
+### 请求方式
+ - GET 
+
+### 参数
+ | 参数名 | 必选 | 说明 |
+ | :-- | :-- | :-- |
+ | code | 否 | 使用code来请求用户信息，仅当用户授权时带该参数 |
+ | state | 是 | 返回状态 |
+
+### 返回参数说明
+ - 如果用户授权：
+     - 如果用户已经注册：返回http://www.jupiter.com/home（主页面）
+     - 如果用户未注册：返回http://www.jupiter.com/registration_page（注册页面）
+ - 如果用户不授权：
+     - 重定向到http://www.jupiter.com/login_page （登录页面）
+
+### 返回示例
+返回主页面：
+｛
+    "error_code": 0,
+    data:｛
+        "uid": 000000001,
+        "username": zscd,
+        "authority": 1,
+        "last_login_at": "0",
+    ｝
+｝
+
+返回注册页面：
+{
+    "error_code": 0,
+    data: {
+        "openid": "offered_by_wechat",
+        "authority": 1,
+    }
+}
