@@ -117,7 +117,7 @@ http://www.jupiter.com/api/v1/mobile_message_get.php
     ｛
         "error_code": 0,
         data:｛
-            "mobile": "13888888888",
+            "phone_num": "13888888888",
             "password": "zscd0218",
             "error_info"："mobile has been registered"
         ｝
@@ -128,7 +128,7 @@ http://www.jupiter.com/api/v1/mobile_message_get.php
     {
         "error_code": 0,
         data: {
-            "mobile": "13888888888",
+            "phone_num": "13888888888",
             "password": "zscd0218",
             "error_info": ""
         }
@@ -165,10 +165,69 @@ http://www.jupiter.com/api/v1/mobile_register.php
     {
         "error_code": 0,
         data: {
-            "mobile": "13888888888",
+            "phone_num": "13888888888",
             "password": "zscd0218",
             "password_error": "password is invalid",
             "message_error": "mobile message does not match"
+        }
+    }
+```
+## 手机登录
+
+### 简要描述
+ - 通过上传手机帐号，密码，经过对数据库的查重验证后，若不存在该手机号则返回注册界面，若存在该手机号但是密码信息不匹配，则返回登录错误。
+
+### 请求URL
+http://www.jupiter.com/api/v1/mobile_login.php
+
+### 请求方式
+ - GET
+
+### 参数
+ | 参数名 | 必选 | 说明 |
+ | :-- | :-- | :-- |
+ | mobile | 是 | 提供要手机账号在数据库中查找记录 |
+ | password | 是 | 提供密码进行验证 |
+
+
+### 返回参数说明
+  - 登录成功，返回http://www.jupiter.com/main_page (主页面)
+  - 登录失败(未找到手机号)，返回http://www.jupiter.com/registration_page (注册页面)
+  - 登录失败(密码错误)，返回密码错误提示
+
+### 返回示例
+用户登录成功：
+```json
+    {
+        "error_code": 0,
+        data: {
+             "uid": 000000001,
+             "phone_num": "13888888888",
+             "username": zscd,
+             "authority": 1,
+             "last_login_at": "0",
+        }
+    }
+```
+用户登录失败(未找到注册手机号)：
+```json
+    {
+        "error_code": 0,
+        data: {
+            "phone_num": "13888888888",
+            "password": "zscd0218",
+            "phone_num_error": "could not find the phone_num",
+        }
+    }
+```
+用户登录失败(密码错误)：
+```json
+    {
+        "error_code": 0,
+        data: {
+            "phone_num": "13888888888",
+            "password": "zscd0218",
+            "password_error": "password is invalid",
         }
     }
 ```
