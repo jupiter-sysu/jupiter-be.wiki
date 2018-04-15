@@ -165,8 +165,8 @@ http://www.jupiter.com/api/v1/mobile_register.php
     {
         "error_code": 0,
         data: {
-            "mobile": 13888888888,
-            "password": zscd0218,
+            "mobile": "13888888888",
+            "password": "zscd0218",
             "password_error": "password is invalid",
             "message_error": "mobile message does not match"
         }
