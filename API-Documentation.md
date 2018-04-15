@@ -117,8 +117,8 @@ http://www.jupiter.com/api/v1/mobile_message_get.php
     ｛
         "error_code": 0,
         data:｛
-            "mobile": 13888888888,
-            "password": zscd0218,
+            "mobile": "13888888888",
+            "password": "zscd0218",
             "error_info"："mobile has been registered"
         ｝
     ｝
@@ -128,8 +128,8 @@ http://www.jupiter.com/api/v1/mobile_message_get.php
     {
         "error_code": 0,
         data: {
-            "mobile": 13888888888,
-            "password": zscd0218,
+            "mobile": "13888888888",
+            "password": "zscd0218",
             "error_info"：""
         }
     }
