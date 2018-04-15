@@ -130,7 +130,7 @@ http://www.jupiter.com/api/v1/mobile_message_get.php
         data: {
             "mobile": 13888888888,
             "password": zscd0218,
-            "error_info"："",
+            "error_info"：""
         }
     }
 ```
@@ -167,7 +167,7 @@ http://www.jupiter.com/api/v1/mobile_register.php
         data: {
             "mobile": 13888888888,
             "password": zscd0218,
-            "password_error"："password is invalid",
+            "password_error": "password is invalid",
             "message_error": "mobile message does not match"
         }
     }
