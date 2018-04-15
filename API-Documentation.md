@@ -86,3 +86,89 @@ http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
         }
     }
 ```
+***
+
+## 手机验证码获取
+
+### 简要描述
+ - 通过上传手机，经过对数据库的查重验证后，向手机发送验证码进行身份验证，并将验证码传回。
+
+### 请求URL
+http://www.jupiter.com/api/v1/mobile_message_get.php
+
+### 请求方式
+ - POST 
+
+### 参数
+ | 参数名 | 必选 | 说明 |
+ | :-- | :-- | :-- |
+ | mobile | 是 | 提供要注册的手机进行查重并获取验证码 |
+ | password | 否 | 提供要注册的手机所选用的密码，如果暂未输入也可成功提交 |
+
+
+### 返回参数说明
+  - 无论用户是否注册，返回http://www.jupiter.com/registration_page （注册页面）
+    - 如果用户已经注册：返回错误信息，error_info: "mobile has been registered"，并返回原有注册信息
+    - 如果用户未注册：返回原有注册信息，并且返回短信验证码信息
+
+### 返回示例
+用户已经注册：
+```json
+    ｛
+        "error_code": 0,
+        data:｛
+            "mobile": 13888888888,
+            "password": zscd0218,
+            "error_info"："mobile has been registered"
+        ｝
+    ｝
+```
+用户未注册：
+```json
+    {
+        "error_code": 0,
+        data: {
+            "mobile": 13888888888,
+            "password": zscd0218,
+            "error_info"："",
+        }
+    }
+```
+***
+
+## 手机注册
+
+### 简要描述
+ - 通过上传手机作为帐号，密码，手机验证码等信息，经过对数据库的查重验证后，完成注册。
+
+### 请求URL
+http://www.jupiter.com/api/v1/mobile_register.php
+
+### 请求方式
+ - POST 
+
+### 参数
+ | 参数名 | 必选 | 说明 |
+ | :-- | :-- | :-- |
+ | mobile | 是 | 提供要注册的手机进行查重并获取验证码 |
+ | password | 是 | 提供要注册的手机所选用的密码 |
+ | mobile_message | 是 | 提供要注册的手机所获得的验证码 |
+
+
+### 返回参数说明
+  - 注册成功，返回http://www.jupiter.com/login_page （登录页面）
+  - 注册失败，返回失败的信息
+
+### 返回示例
+用户注册失败：
+```json
+    {
+        "error_code": 0,
+        data: {
+            "mobile": 13888888888,
+            "password": zscd0218,
+            "password_error"："password is invalid",
+            "message_error": "mobile message does not match"
+        }
+    }
+```
