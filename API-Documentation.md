@@ -107,8 +107,8 @@ http://www.jupiter.com/api/v1/mobile_message.php
 
 
 ### 返回参数说明
-  - 如果用户已经注册：返回错误信息，error_code:401, error_info: "mobile has been registered"，并返回原有注册信息
-  - 如果用户未注册：返回成功的信息，error_code:200
+  - 如果用户已经注册：返回错误信息，error_code:401, error_info: "mobile has been registered"。
+  - 如果用户未注册：返回成功的信息，error_code:200。
 
 ### 返回示例
 用户已经注册：
@@ -117,7 +117,7 @@ http://www.jupiter.com/api/v1/mobile_message.php
         "error_code": 401,
         data:｛
             "phone_num": "13888888888",
-            "error_info"："mobile has been registered"
+            "error_info": "mobile has been registered"
         ｝
     ｝
 ```
