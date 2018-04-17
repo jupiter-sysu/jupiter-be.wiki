@@ -94,7 +94,7 @@ http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
  - 通过上传手机，经过对数据库的查重验证后，向手机发送验证码进行身份验证，并将验证码传回。
 
 ### 请求URL
-http://www.jupiter.com/api/v1/mobile_message_get.php
+http://www.jupiter.com/api/v1/mobile_message.php
 
 ### 请求方式
  - POST 
@@ -103,22 +103,20 @@ http://www.jupiter.com/api/v1/mobile_message_get.php
  | 参数名 | 必选 | 说明 |
  | :-- | :-- | :-- |
  | mobile | 是 | 提供要注册的手机进行查重并获取验证码 |
- | password | 否 | 提供要注册的手机所选用的密码，如果暂未输入也可成功提交 |
+ | password | 是 | 提供要注册的手机所选用的密码 |
 
 
 ### 返回参数说明
-  - 无论用户是否注册，返回http://www.jupiter.com/registration_page （注册页面）
-    - 如果用户已经注册：返回错误信息，error_info: "mobile has been registered"，并返回原有注册信息
-    - 如果用户未注册：返回原有注册信息，并且返回短信验证码信息
+  - 如果用户已经注册：返回错误信息，error_info: "mobile has been registered"，并返回原有注册信息
+  - 如果用户未注册：返回成功的信息
 
 ### 返回示例
 用户已经注册：
 ```json
     ｛
-        "error_code": 0,
+        "error_code": 1,
         data:｛
             "phone_num": "13888888888",
-            "password": "zscd0218",
             "error_info"："mobile has been registered"
         ｝
     ｝
@@ -129,8 +127,7 @@ http://www.jupiter.com/api/v1/mobile_message_get.php
         "error_code": 0,
         data: {
             "phone_num": "13888888888",
-            "password": "zscd0218",
-            "error_info": ""
+            "error_info"："mobile has been registered"
         }
     }
 ```
@@ -142,7 +139,7 @@ http://www.jupiter.com/api/v1/mobile_message_get.php
  - 通过上传手机作为帐号，密码，手机验证码等信息，经过对数据库的查重验证后，完成注册。
 
 ### 请求URL
-http://www.jupiter.com/api/v1/mobile_register.php
+http://www.jupiter.com/registration_page （注册页面）
 
 ### 请求方式
  - POST 
@@ -150,24 +147,35 @@ http://www.jupiter.com/api/v1/mobile_register.php
 ### 参数
  | 参数名 | 必选 | 说明 |
  | :-- | :-- | :-- |
- | mobile | 是 | 提供要注册的手机进行查重并获取验证码 |
- | password | 是 | 提供要注册的手机所选用的密码 |
+ | mobile | 是 | 提供要注册的手机 |
  | mobile_message | 是 | 提供要注册的手机所获得的验证码 |
 
 
 ### 返回参数说明
   - 注册成功，返回http://www.jupiter.com/login_page （登录页面）
-  - 注册失败，返回失败的信息
+  - 注册失败，返回失败的信息，类型有两种，如示例所示
 
 ### 返回示例
 用户注册失败：
 ```json
     {
-        "error_code": 0,
+        "error_code": 1,
         data: {
             "phone_num": "13888888888",
             "password": "zscd0218",
             "password_error": "password is invalid",
+            "message_error": ""
+        }
+    }
+```
+
+```json
+    {
+        "error_code": 2,
+        data: {
+            "phone_num": "13888888888",
+            "password": "zscd0218",
+            "password_error": "",
             "message_error": "mobile message does not match"
         }
     }
