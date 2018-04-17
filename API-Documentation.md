@@ -107,14 +107,14 @@ http://www.jupiter.com/api/v1/mobile_message.php
 
 
 ### 返回参数说明
-  - 如果用户已经注册：返回错误信息，error_info: "mobile has been registered"，并返回原有注册信息
-  - 如果用户未注册：返回成功的信息
+  - 如果用户已经注册：返回错误信息，error_code:401, error_info: "mobile has been registered"，并返回原有注册信息
+  - 如果用户未注册：返回成功的信息，error_code:200
 
 ### 返回示例
 用户已经注册：
 ```json
     ｛
-        "error_code": 1,
+        "error_code": 401,
         data:｛
             "phone_num": "13888888888",
             "error_info"："mobile has been registered"
@@ -124,10 +124,10 @@ http://www.jupiter.com/api/v1/mobile_message.php
 用户未注册：
 ```json
     {
-        "error_code": 0,
+        "error_code": 200,
         data: {
             "phone_num": "13888888888",
-            "error_info"："mobile has been registered"
+            "error_info"：""
         }
     }
 ```
@@ -152,17 +152,28 @@ http://www.jupiter.com/registration_page （注册页面）
 
 
 ### 返回参数说明
-  - 注册成功，返回http://www.jupiter.com/login_page （登录页面）
-  - 注册失败，返回失败的信息，类型有两种，如示例所示
+  - 注册成功，返回成功的信息，error_code为200
+  - 注册失败，返回失败的信息，类型有两种。第一种为密码不合法，error_code为401，第二种为验证码不匹配，error_code为402
 
 ### 返回示例
+用户注册成功：
+```json
+    {
+        "error_code": 200,
+        data: {
+            "phone_num": "13888888888",
+            "password_error": "",
+            "message_error": ""
+        }
+    }
+```
+
 用户注册失败：
 ```json
     {
-        "error_code": 1,
+        "error_code": 401,
         data: {
             "phone_num": "13888888888",
-            "password": "zscd0218",
             "password_error": "password is invalid",
             "message_error": ""
         }
@@ -171,10 +182,9 @@ http://www.jupiter.com/registration_page （注册页面）
 
 ```json
     {
-        "error_code": 2,
+        "error_code": 402,
         data: {
             "phone_num": "13888888888",
-            "password": "zscd0218",
             "password_error": "",
             "message_error": "mobile message does not match"
         }
