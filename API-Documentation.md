@@ -70,7 +70,7 @@ http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
         "error_code": 0,
         data:｛
             "uid": 000000001,
-            "username": zscd,
+            "username": "zscd",
             "authority": 1,
             "last_login_at": "0",
         ｝
