@@ -69,7 +69,7 @@ http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
     ｛
         "error_code": 0,
         data:｛
-            "uid": 000000001,
+            "uid": "000000001",
             "username": "zscd",
             "authority": 1,
             "last_login_at": "0",
@@ -189,12 +189,12 @@ http://www.jupiter.com/registration_page （注册页面）
 http://www.jupiter.com/api/v1/mobile_login.php
 
 ### 请求方式
- - GET
+ - POST
 
 ### 参数
  | 参数名 | 必选 | 说明 |
  | :-- | :-- | :-- |
- | mobile | 是 | 提供要手机账号在数据库中查找记录 |
+ | phone_num | 是 | 提供要手机账号在数据库中查找记录 |
  | password | 是 | 提供密码进行验证 |
 
 
@@ -209,9 +209,9 @@ http://www.jupiter.com/api/v1/mobile_login.php
     {
         "error_code": 0,
         data: {
-             "uid": 000000001,
+             "uid": "000000001",
              "phone_num": "13888888888",
-             "username": zscd,
+             "username": "zscd",
              "authority": 1,
              "last_login_at": "0",
         }
