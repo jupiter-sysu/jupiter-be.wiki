@@ -1,5 +1,5 @@
 # DB Documentation of Jupiter
-> Sprint1, 2018/4/13 updated.
+> Sprint1, 2018/4/18 updated by Jerry
 
 ## Table:"user_info"
 
