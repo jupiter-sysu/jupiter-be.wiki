@@ -1,6 +1,9 @@
 # DB Documentation of Jupiter
 > Sprint1, 2018/4/18 updated by Jerry
 
+## About Database:
+数据编码：gbk_chinese_ci
+
 ## Table:"user_info"
 
 | 字段名 | 数据类型 | 字段含义 |
