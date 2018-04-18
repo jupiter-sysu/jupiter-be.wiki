@@ -1,5 +1,3 @@
-## jupiter-be wiki
-
 API文档：[API Documentation](https://github.com/jupiter-sysu/jupiter-be/wiki/API-Documentation)
 
 数据库文档：[Database Documentation](https://github.com/jupiter-sysu/jupiter-be/wiki/Database-Documentation)
