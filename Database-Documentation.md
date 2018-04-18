@@ -13,3 +13,8 @@
 | create_at | DATE() | 创建日期，格式：YYYY-MM-DD|
 | last_login | DATETIME() | 上次登录时间，格式：YYYY-MM-DD HH:MM:SS|
 
+## Table:"wechat_user_info"
+| 字段名 | 数据类型 | 字段含义 |
+| :----- | :----- | :----- | 
+| user_id | CHAR(9) | 用户ID |
+| openid | CHAR(28) | 使用微信登录用户的唯一标识，由微信提供 |
