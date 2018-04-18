@@ -29,7 +29,7 @@
  | scope | 是 | 应用授权作用域，拥有多个作用域用逗号（,）分隔，网页应用目前仅填写snsapi_login |
  | state | 否 | 用于保持请求和回调的状态，授权请求后原样带回给第三方。该参数可用于防止csrf攻击（跨站请求伪造攻击），建议第三方带上该参数，可设置为简单的随机数加session进行校验 |
 
-注：redirect_uri应重定向到后端，由后端进行逻辑判断后返回主页面或注册页面，对应接口为「微信登录重定向」，redirect_uri为http://www.jupiter.com/api/v1/wechat_jump_page
+注：redirect_uri应重定向到「微信登录重定向」，由后端进行逻辑判断后返回主页面或注册页面对应数据，redirect_uri为119.23.201.138/api/v1/wechat_jump_page
 
 ### 返回参数说明
 此处为微信接口，由微信开发平台返回code和state到后端。
@@ -45,7 +45,7 @@
  - 使用微信登录后，根据数据库中是否有该用户的信息，判断重定向的路径。
 
 ### 请求URL
-http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
+119.23.201.138/api/v1/wechat_jump_page
 
 ### 请求方式
  - GET 
@@ -58,10 +58,10 @@ http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
 
 ### 返回参数说明
  - 如果用户授权：
-     - 如果用户已经注册：返回http://www.jupiter.com/home （主页面）
-     - 如果用户未注册：返回http://www.jupiter.com/registration_page （注册页面）
+     - 如果用户已经注册：返回主页用户信息数据
+     - 如果用户未注册：返回微信的openid和用户权限（用于注册）
  - 如果用户不授权：
-     - 重定向到http://www.jupiter.com/login_page （登录页面）
+     - 返回411："Unauthorized user."
 
 ### 返回示例
 返回主页面：
@@ -84,6 +84,14 @@ http://www.jupiter.com/api/v1/wechat_jump_page?code=CODE&state=STATE
             "openid": "offered_by_wechat",
             "authority": 1,
         }
+    }
+```
+
+用户不授权：
+```json
+    {
+        "error_code": 411,
+        "messege": "Unauthorized user."
     }
 ```
 ***
