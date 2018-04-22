@@ -108,7 +108,7 @@ http://www.jupiter.com/api/v1/mobile_message.php
 ### 参数
  | 参数名 | 必选 | 说明 |
  | :-- | :-- | :-- |
- | mobile | 是 | 提供要注册的手机进行查重并获取验证码 |
+ | phone_num | 是 | 提供要注册的手机进行查重并获取验证码 |
  | password | 是 | 提供要注册的手机所选用的密码 |
 
 
@@ -153,7 +153,7 @@ http://www.jupiter.com/registration_page （注册页面）
 ### 参数
  | 参数名 | 必选 | 说明 |
  | :-- | :-- | :-- |
- | mobile | 是 | 提供要注册的手机 |
+ | phone_num | 是 | 提供要注册的手机 |
  | mobile_message | 是 | 提供要注册的手机所获得的验证码 |
 
 
