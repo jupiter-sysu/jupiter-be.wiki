@@ -70,8 +70,7 @@
         data:｛
             "uid": "000000001",
             "username": "zscd",
-            "authority": 1,
-            "last_login_at": "0",
+            "authority": 1
         ｝
     ｝
 ```
@@ -229,8 +228,7 @@ http://39.108.15.127/Jupiter/mobile_login.php
              "uid": "000000001",
              "phone_num": "13888888888",
              "username": "zscd",
-             "authority": 1,
-             "last_login_at": "0",
+             "authority": 1
         }
     }
 ```
