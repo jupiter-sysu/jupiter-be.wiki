@@ -203,7 +203,7 @@ http://www.jupiter.com/registration_page （注册页面）
  - 通过上传手机帐号，密码，经过对数据库的查重验证后，若不存在该手机号则返回注册界面，若存在该手机号但是密码信息不匹配，则返回登录错误。
 
 ### 请求URL
-http://www.jupiter.com/api/v1/mobile_login.php
+http://39.108.15.127/Jupiter/mobile_login.php
 
 ### 请求方式
  - POST
@@ -224,7 +224,7 @@ http://www.jupiter.com/api/v1/mobile_login.php
 用户登录成功：
 ```json
     {
-        "error_code": 0,
+        "error_code": 200,
         data: {
              "uid": "000000001",
              "phone_num": "13888888888",
@@ -237,7 +237,7 @@ http://www.jupiter.com/api/v1/mobile_login.php
 用户登录失败(未找到注册手机号)：
 ```json
     {
-        "error_code": 0,
+        "error_code": 401,
         data: {
             "phone_num": "13888888888",
             "password": "zscd0218",
@@ -248,7 +248,7 @@ http://www.jupiter.com/api/v1/mobile_login.php
 用户登录失败(密码错误)：
 ```json
     {
-        "error_code": 0,
+        "error_code": 402,
         data: {
             "phone_num": "13888888888",
             "password": "zscd0218",
