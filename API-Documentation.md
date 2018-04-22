@@ -168,7 +168,6 @@ http://www.jupiter.com/registration_page （注册页面）
         "error_code": 200,
         data: {
             "phone_num": "13888888888",
-            "password_error": "",
             "message_error": ""
         }
     }
@@ -181,7 +180,6 @@ http://www.jupiter.com/registration_page （注册页面）
         "error_code": 402,
         data: {
             "phone_num": "13888888888",
-            "password_error": "",
             "message_error": "mobile message does not match"
         }
     }
