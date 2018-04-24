@@ -100,7 +100,7 @@
  - 通过上传手机，经过对数据库的查重验证后，向手机发送验证码进行身份验证，并将验证码传回。
 
 ### 请求URL
-http://www.jupiter.com/api/v1/mobile_message.php
+39.108.15.127/Jupiter/mobile_message.php
 
 ### 请求方式
  - POST 
@@ -113,14 +113,14 @@ http://www.jupiter.com/api/v1/mobile_message.php
 
 
 ### 返回参数说明
-  - 如果用户已经注册：返回错误信息，error_code:401, error_info: "mobile has been registered"。
+  - 如果用户已经注册：返回错误信息，error_code:413, error_info: "mobile has been registered"。
   - 如果用户未注册：返回成功的信息，error_code:200。
 
 ### 返回示例
 用户已经注册：
 ```json
     ｛
-        "error_code": 401,
+        "error_code": 413,
         data:｛
             "phone_num": "13888888888",
             "error_info": "mobile has been registered"
@@ -145,7 +145,7 @@ http://www.jupiter.com/api/v1/mobile_message.php
  - 通过上传手机作为帐号，密码，手机验证码等信息，经过对数据库的查重验证后，完成注册。
 
 ### 请求URL
-http://www.jupiter.com/registration_page （注册页面）
+39.108.15.127/Jupiter/registration_page.php （注册页面）
 
 ### 请求方式
  - POST 
@@ -159,7 +159,7 @@ http://www.jupiter.com/registration_page （注册页面）
 
 ### 返回参数说明
   - 注册成功，返回成功的信息，error_code为200。
-  - 注册失败，返回失败的信息，例如验证码不匹配，error_code为402。
+  - 注册失败，返回失败的信息，例如验证码不匹配，error_code为412。
 
 ### 返回示例
 用户注册成功：
@@ -177,7 +177,7 @@ http://www.jupiter.com/registration_page （注册页面）
 
 ```json
     {
-        "error_code": 402,
+        "error_code": 412,
         data: {
             "phone_num": "13888888888",
             "message_error": "mobile message does not match"
