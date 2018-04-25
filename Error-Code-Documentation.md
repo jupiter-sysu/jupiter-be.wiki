@@ -6,13 +6,13 @@
 
 含义：用户未授权使用微信登录。
 
-## 412
+## 402
 
 信息：`"message is not matched."`
 
 含义：验证码不匹配。
 
-## 413
+## 401
 
 信息：`"mobile phone has been registered."`
 
