@@ -100,7 +100,7 @@
  - 通过上传手机，经过对数据库的查重验证后，向手机发送验证码进行身份验证，并将验证码传回。
 
 ### 请求URL
-39.108.15.127/Jupiter/mobile_message.php
+39.108.15.127/Jupiter/mobile_message
 
 ### 请求方式
  - POST 
@@ -145,7 +145,7 @@
  - 通过上传手机作为帐号，密码，手机验证码等信息，经过对数据库的查重验证后，完成注册。
 
 ### 请求URL
-39.108.15.127/Jupiter/registration_page.php （注册页面）
+39.108.15.127/Jupiter/registration_page （注册页面）
 
 ### 请求方式
  - POST 
@@ -190,7 +190,7 @@
  - 通过上传手机帐号，密码，经过对数据库的查重验证后，若不存在该手机号则返回注册界面，若存在该手机号但是密码信息不匹配，则返回登录错误。
 
 ### 请求URL
-http://39.108.15.127/Jupiter/mobile_login.php
+http://39.108.15.127/Jupiter/mobile_login
 
 ### 请求方式
  - POST
