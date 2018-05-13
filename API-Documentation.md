@@ -139,6 +139,48 @@
 ```
 ***
 
+## 手机验证码确认
+
+### 简要描述
+ - 通过上传验证码，并与原本所需验证码比较，并返回相应参数。
+
+### 请求URL
+39.108.15.127/Jupiter/verify_message
+
+### 请求方式
+ - POST 
+
+### 参数
+ | 参数名 | 必选 | 说明 |
+ | :-- | :-- | :-- |
+ | message | 是 | 提供所受到的验证码 |
+
+
+### 返回参数说明
+  - 如果验证码匹配：返回成功信息，error_code:200。
+  - 如果验证码不匹配：返回错误信息，error_code:401, error_info: "message doesn't match"。
+
+### 返回示例
+验证码不匹配：
+```json
+    ｛
+        "error_code": 401,
+        data:｛
+            "error_info": "message doesn't match"
+        ｝
+    ｝
+```
+验证码匹配：
+```json
+    {
+        "error_code": 200,
+        data: {
+            "error_info"：""
+        }
+    }
+```
+***
+
 ## 手机注册
 
 ### 简要描述
@@ -227,7 +269,7 @@ http://39.108.15.127/Jupiter/mobile_login
         data: {
             "phone_num": "13888888888",
             "password": "zscd0218",
-            "phone_num_error": "could not find the phone_num",
+            "phone_num_error": "could not find the phone_num"
         }
     }
 ```
@@ -238,7 +280,95 @@ http://39.108.15.127/Jupiter/mobile_login
         data: {
             "phone_num": "13888888888",
             "password": "zscd0218",
-            "password_error": "password is invalid",
+            "password_error": "password is invalid"
         }
     }
 ```
+
+## 获取修改密码所需验证码
+
+### 简要描述
+ - 通过上传需要修改密码的手机号来获取验证码。
+
+### 请求URL
+39.108.15.127/Jupiter/password_change
+
+### 请求方式
+ - POST 
+
+### 参数
+ | 参数名 | 必选 | 说明 |
+ | :-- | :-- | :-- |
+ | phone_num | 是 | 需要修改密码的手机号 |
+
+
+### 返回参数说明
+  - 如果用户已经注册：返回错误信息，error_code:413, error_info: "mobile has been registered"。
+  - 如果用户未注册：返回成功的信息，error_code:200。
+
+### 返回示例
+用户已经注册：
+```json
+    ｛
+        "error_code": 413,
+        data:｛
+            "phone_num": "13888888888",
+            "error_info": "mobile has been registered"
+        ｝
+    ｝
+```
+用户未注册：
+```json
+    {
+        "error_code": 200,
+        data: {
+            "phone_num": "13888888888",
+            "error_info"：""
+        }
+    }
+```
+***
+
+## 修改密码
+
+### 简要描述
+ - 修改对应手机号用户的密码。
+
+### 请求URL
+39.108.15.127/Jupiter/new_password
+
+### 请求方式
+ - POST 
+
+### 参数
+ | 参数名 | 必选 | 说明 |
+ | :-- | :-- | :-- |
+ | password | 是 | 修改后的新密码 |
+
+
+### 返回参数说明
+  - 如果新密码与旧密码重复：返回错误信息，error_code:403, error_info: "do not repeat changing your password"。
+  - 如果新密码与旧密码不重复：返回成功的信息，error_code:200。
+
+### 返回示例
+密码重复：
+```json
+    ｛
+        "error_code": 403,
+        data:｛
+            "phone_num": "13888888888",
+            "error_info": "do not repeat changing your password"
+        ｝
+    ｝
+```
+修改成功：
+```json
+    {
+        "error_code": 200,
+        data: {
+            "phone_num": "13888888888",
+            "error_info"：""
+        }
+    }
+```
+***
