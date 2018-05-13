@@ -80,7 +80,7 @@
         "error_code": 0,
         data: {
             "openid": "offered_by_wechat",
-            "authority": 1,
+            "authority": 1
         }
     }
 ```
@@ -175,7 +175,7 @@
     {
         "error_code": 200,
         data: {
-            "error_info"：""
+            "error_info": ""
         }
     }
 ```
@@ -323,7 +323,7 @@ http://39.108.15.127/Jupiter/mobile_login
         "error_code": 200,
         data: {
             "phone_num": "13888888888",
-            "error_info"：""
+            "error_info": ""
         }
     }
 ```
@@ -367,7 +367,7 @@ http://39.108.15.127/Jupiter/mobile_login
         "error_code": 200,
         data: {
             "phone_num": "13888888888",
-            "error_info"：""
+            "error_info": ""
         }
     }
 ```
