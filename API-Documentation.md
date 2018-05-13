@@ -65,20 +65,20 @@
 ### 返回示例
 返回主页面：
 ```json
-    ｛
+    {
         "error_code": 0,
-        data:｛
+        "data": {
             "uid": "000000001",
             "username": "zscd",
             "authority": 1
-        ｝
-    ｝
+        }
+    }
 ```
 返回注册页面：
 ```json
     {
         "error_code": 0,
-        data: {
+        "data": {
             "openid": "offered_by_wechat",
             "authority": 1
         }
@@ -119,19 +119,19 @@
 ### 返回示例
 用户已经注册：
 ```json
-    ｛
+    {
         "error_code": 413,
-        data:｛
+        "data": {
             "phone_num": "13888888888",
             "error_info": "mobile has been registered"
-        ｝
-    ｝
+        }
+    }
 ```
 用户未注册：
 ```json
     {
         "error_code": 200,
-        data: {
+        "data": {
             "phone_num": "13888888888",
             "error_info"：""
         }
@@ -163,18 +163,18 @@
 ### 返回示例
 验证码不匹配：
 ```json
-    ｛
+    {
         "error_code": 401,
-        data:｛
+        "data": {
             "error_info": "message doesn't match"
-        ｝
-    ｝
+        }
+    }
 ```
 验证码匹配：
 ```json
     {
         "error_code": 200,
-        data: {
+        "data": {
             "error_info": ""
         }
     }
@@ -208,7 +208,7 @@
 ```json
     {
         "error_code": 200,
-        data: {
+        "data": {
             "phone_num": "13888888888",
             "message_error": ""
         }
@@ -220,7 +220,7 @@
 ```json
     {
         "error_code": 412,
-        data: {
+        "data": {
             "phone_num": "13888888888",
             "message_error": "mobile message does not match"
         }
@@ -254,7 +254,7 @@ http://39.108.15.127/Jupiter/mobile_login
 ```json
     {
         "error_code": 200,
-        data: {
+        "data": {
              "uid": "000000001",
              "phone_num": "13888888888",
              "username": "zscd",
@@ -266,7 +266,7 @@ http://39.108.15.127/Jupiter/mobile_login
 ```json
     {
         "error_code": 401,
-        data: {
+        "data": {
             "phone_num": "13888888888",
             "password": "zscd0218",
             "phone_num_error": "could not find the phone_num"
@@ -277,7 +277,7 @@ http://39.108.15.127/Jupiter/mobile_login
 ```json
     {
         "error_code": 402,
-        data: {
+        "data": {
             "phone_num": "13888888888",
             "password": "zscd0218",
             "password_error": "password is invalid"
@@ -309,19 +309,19 @@ http://39.108.15.127/Jupiter/mobile_login
 ### 返回示例
 用户已经注册：
 ```json
-    ｛
+    {
         "error_code": 413,
-        data:｛
+        "data": {
             "phone_num": "13888888888",
             "error_info": "mobile has been registered"
-        ｝
-    ｝
+        }
+    }
 ```
 用户未注册：
 ```json
     {
         "error_code": 200,
-        data: {
+        "data": {
             "phone_num": "13888888888",
             "error_info": ""
         }
@@ -353,21 +353,21 @@ http://39.108.15.127/Jupiter/mobile_login
 ### 返回示例
 密码重复：
 ```json
-    ｛
+    {
         "error_code": 403,
-        data:｛
+        "data": {
             "phone_num": "13888888888",
             "error_info": "do not repeat changing your password"
-        ｝
-    ｝
+        }
+    }
 ```
 修改成功：
 ```json
     {
         "error_code": 200,
-        data: {
+        "data": {
             "phone_num": "13888888888",
-            "error_info": ""
+            "error_info": "s",
         }
     }
 ```
