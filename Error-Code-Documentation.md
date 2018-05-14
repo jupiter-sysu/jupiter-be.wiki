@@ -20,7 +20,7 @@
 
 ## 414
 
-信息：`"mobile hasn't been registered."`
+信息：`"mobile has not been registered."`
 
 含义：手机号码未注册
 
