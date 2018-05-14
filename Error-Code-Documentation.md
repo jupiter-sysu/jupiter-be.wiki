@@ -8,9 +8,9 @@
 
 ## 412
 
-信息：`"message doesn't match."`
+信息：`"mobile message doesn't match."`
 
-含义：验证码不匹配
+含义：手机验证码不匹配
 
 ## 413
 
