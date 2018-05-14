@@ -100,7 +100,7 @@
  - 通过上传手机，经过对数据库的查重验证后，向手机发送验证码进行身份验证，并将验证码传回。
 
 ### 请求URL
-39.108.15.127/Jupiter/mobile_message
+39.108.15.127/Jupiter/registration/mobile_message
 
 ### 请求方式
  - POST 
@@ -145,7 +145,7 @@
  - 通过上传验证码，并与原本所需验证码比较，并返回相应参数。
 
 ### 请求URL
-39.108.15.127/Jupiter/verify_message
+39.108.15.127/Jupiter/modify_password/verify_message
 
 ### 请求方式
  - POST 
@@ -187,7 +187,7 @@
  - 通过上传手机作为帐号，密码，手机验证码等信息，经过对数据库的查重验证后，完成注册。
 
 ### 请求URL
-39.108.15.127/Jupiter/registration_page （注册页面）
+39.108.15.127/Jupiter/registration/registration_page （注册页面）
 
 ### 请求方式
  - POST 
@@ -291,7 +291,7 @@ http://39.108.15.127/Jupiter/mobile_login
  - 通过上传需要修改密码的手机号来获取验证码。
 
 ### 请求URL
-39.108.15.127/Jupiter/password_change
+39.108.15.127/Jupiter/modify_password/password_change
 
 ### 请求方式
  - POST 
@@ -335,7 +335,7 @@ http://39.108.15.127/Jupiter/mobile_login
  - 修改对应手机号用户的密码。
 
 ### 请求URL
-39.108.15.127/Jupiter/new_password
+39.108.15.127/Jupiter/modify_password/new_password
 
 ### 请求方式
  - POST 
