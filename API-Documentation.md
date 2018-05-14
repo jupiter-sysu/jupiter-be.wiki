@@ -158,15 +158,15 @@
 
 ### 返回参数说明
   - 如果验证码匹配：返回成功信息，error_code:200。
-  - 如果验证码不匹配：返回错误信息，error_code:401, error_info: "message doesn't match"。
+  - 如果验证码不匹配：返回错误信息，error_code:412, error_info: "mobile message doesn't match"。
 
 ### 返回示例
 验证码不匹配：
 ```json
     {
-        "error_code": 401,
+        "error_code": 412,
         "data": {
-            "error_info": "message doesn't match"
+            "error_info": "mobile message doesn't match"
         }
     }
 ```
@@ -201,7 +201,7 @@
 
 ### 返回参数说明
   - 注册成功，返回成功的信息，error_code为200。
-  - 注册失败，返回失败的信息，例如验证码不匹配，error_code为412。
+  - 注册失败，返回失败的信息，例如验证码不匹配，error_code为412, error_info: "mobile message doesn't match"。
 
 ### 返回示例
 用户注册成功：
@@ -303,17 +303,17 @@ http://39.108.15.127/Jupiter/mobile_login
 
 
 ### 返回参数说明
-  - 如果用户已经注册：返回错误信息，error_code:413, error_info: "mobile has been registered"。
+  - 如果用户已经注册：返回错误信息，error_code:414, error_info: "mobile has not been registered"。
   - 如果用户未注册：返回成功的信息，error_code:200。
 
 ### 返回示例
 用户已经注册：
 ```json
     {
-        "error_code": 413,
+        "error_code": 414,
         "data": {
             "phone_num": "13888888888",
-            "error_info": "mobile has been registered"
+            "error_info": "mobile has not been registered"
         }
     }
 ```
@@ -347,17 +347,17 @@ http://39.108.15.127/Jupiter/mobile_login
 
 
 ### 返回参数说明
-  - 如果新密码与旧密码重复：返回错误信息，error_code:403, error_info: "do not repeat changing your password"。
+  - 如果新密码与旧密码重复：返回错误信息，error_code:415, error_info: "do not repeat your operations."。
   - 如果新密码与旧密码不重复：返回成功的信息，error_code:200。
 
 ### 返回示例
 密码重复：
 ```json
     {
-        "error_code": 403,
+        "error_code": 415,
         "data": {
             "phone_num": "13888888888",
-            "error_info": "do not repeat changing your password"
+            "error_info": "do not repeat your operations."
         }
     }
 ```
