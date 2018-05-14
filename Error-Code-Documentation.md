@@ -6,3 +6,26 @@
 
 含义：用户未授权使用微信登录。
 
+## 412
+
+信息：`"message doesn't match."`
+
+含义：验证码不匹配
+
+## 413
+
+信息：`"mobile has been registered."`
+
+含义：手机号码已注册
+
+## 414
+
+信息：`"mobile hasn't been registered."`
+
+含义：手机号码未注册
+
+## 415
+
+信息：`"do not repeat your operations."`
+
+含义：重复操作
