@@ -8,7 +8,7 @@
 
 | 字段名 | 数据类型 | 字段含义 |
 | :----- | :----- | :----- | 
-| user_id | CHAR(9) | 用户ID |
+| user_id | INT(9) | 用户ID |
 | phone_num | VARCHAR(14) | 电话号码（含国际区号） |
 | user_name | VARCHAR(20) | 用户名|
 | crypted_password | VARCHAR(255) | 加密密码串，使用bcrypt加密 |
@@ -18,5 +18,24 @@
 ## Table:"wechat_user_info"
 | 字段名 | 数据类型 | 字段含义 |
 | :----- | :----- | :----- | 
-| user_id | CHAR(9) | 用户ID |
+| user_id | INT(9) | 用户ID |
 | openid | CHAR(28) | 使用微信登录用户的唯一标识，由微信提供 |
+
+## Table:"experience"
+
+| 字段名 | 数据类型 | 字段含义 |
+| :----- | :----- | :----- | 
+| experience_id | INT(9) | 用户ID |
+| experience_title | VARCHAR(14) | 体验名称 |
+| experience_brief_decription | VARCHAR(255) | 体验的简要说明 |
+| experience_introduction | VARCHAR(255) | 体验的正式介绍 |
+| experience_feature_num | INT(1) | 体验类型数目 |
+| experience_feature1 | VARCHAR(8) | 体验类型1 |
+| experience_feature2 | VARCHAR(8) | 体验类型2 |
+| experience_feature3 | VARCHAR(8) | 体验类型3 |
+| recommend_reason | VARCHAR(255) | 推荐体验的理由 |
+| stress_infomation | VARCHAR(255) | 额外重点信息 |
+| experience_author_id | INT(9) | 作者的id信息 |
+| cover_img | VARCHAR(255) | 封面图片的url链接信息 |
+| experience_introduction_imgs | VARCHAR(255) | 主题图片的url链接信息 |
+| create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
