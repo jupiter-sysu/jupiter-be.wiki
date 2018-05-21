@@ -47,6 +47,6 @@
 | experience_comment_id | INT(9) | 体验评论ID |
 | experience_comment_text | VARCHAR(255) | 评论的内容 |
 | experience_id | INT(9) | 体验ID |
-| like_num | INT(1) | 体验ID |
+| like_num | INT(1) | 点赞人数 |
 | user_id | INT(9) | 评论作者的id信息 |
 | create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
