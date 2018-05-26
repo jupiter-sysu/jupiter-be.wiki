@@ -59,17 +59,18 @@
 | user_id | INT(9) | 评论作者的id信息 |
 | create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
 
-## Table:"country_info"
+## Table:"city_info"
 
 | 字段名 | 数据类型 | 字段含义 |
 | :----- | :----- | :----- | 
-| country_id | INT(9) | 国家ID |
-| country_name | VARCHAR(255) | 国家名称 |
+| city_id | INT(9) | 城市ID |
+| city_name | VARCHAR(255) | 城市名称 |
+| country_name | VARCHAR(255) | 城市所属国家的名称 |
 
-## Table:"country_experience_info"
+## Table:"city_experience_info"
 
 | 字段名 | 数据类型 | 字段含义 |
 | :----- | :----- | :----- | 
-| country_experience_id | INT(9) | 国家旅游体验ID |
-| country_id | INT(9) | 国家ID |
+| city_experience_id | INT(9) | 城市旅游体验ID |
+| city_id | INT(9) | 国家ID |
 | experience_id | INT(9) | 体验ID |
