@@ -33,7 +33,7 @@
 | experience_feature2 | VARCHAR(8) | 体验类型2 |
 | experience_feature3 | VARCHAR(8) | 体验类型3 |
 | recommend_reason | TEXT | 推荐体验的理由 |
-| stress_infomation | TEXT | 额外重点信息 |
+| highlight_information | TEXT | 额外重点信息 |
 | user_id | INT(9) | 作者的id信息 |
 | cover_img | VARCHAR(255) | 封面图片的url链接信息 |
 | create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
