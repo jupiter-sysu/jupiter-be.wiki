@@ -77,9 +77,10 @@
 | experience_id | INT(9) | 体验ID |
 | experience_feature3 | VARCHAR(8) | 体验类型3 |
 
-## Table:"experience_feature3_info"
+## Table:"feature3_image_info"
 
 | 字段名 | 数据类型 | 字段含义 |
 | :----- | :----- | :----- | 
-| experience_feature3 | VARCHAR(8) | 体验类型3 |
-| cover_img | VARCHAR(255) | 体验的特色对应的图片的url链接信息 |
+| feature3_image_id | INT(9) | 体验类型ID |
+| feature3_image_name | VARCHAR(8) | 体验类型名称 |
+| cover_img | VARCHAR(255) | 体验类型对应的图片的url链接信息 |
