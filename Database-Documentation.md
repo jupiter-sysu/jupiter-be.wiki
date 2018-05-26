@@ -65,6 +65,7 @@
 | :----- | :----- | :----- | 
 | city_id | INT(9) | 城市ID |
 | city_name | VARCHAR(255) | 城市名称 |
+| city_img | VARCHAR(255) | 城市图片的url链接信息 |
 | country_name | VARCHAR(255) | 城市所属国家的名称 |
 
 ## Table:"city_experience_info"
