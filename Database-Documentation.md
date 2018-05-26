@@ -55,7 +55,7 @@
 | :----- | :----- | :----- | 
 | review_comment_id | INT(9) | 点评评论ID |
 | experience_review_text | TEXT | 评论的内容 |
-| experience_review_id | INT(9) | 体验ID |
+| experience_review_id | INT(9) | 点评ID |
 | user_id | INT(9) | 评论作者的id信息 |
 | create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
 
