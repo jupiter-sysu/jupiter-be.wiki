@@ -75,3 +75,10 @@
 | city_experience_id | INT(9) | 城市旅游体验ID |
 | city_id | INT(9) | 国家ID |
 | experience_id | INT(9) | 体验ID |
+
+## Table:"experience_feature3_info"
+
+| 字段名 | 数据类型 | 字段含义 |
+| :----- | :----- | :----- | 
+| experience_feature3 | VARCHAR(8) | 体验类型3 |
+| cover_img | VARCHAR(255) | 体验的特色对应的图片的url链接信息 |
