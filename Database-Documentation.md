@@ -75,6 +75,7 @@
 | city_experience_id | INT(9) | 城市旅游体验ID |
 | city_id | INT(9) | 国家ID |
 | experience_id | INT(9) | 体验ID |
+| experience_feature3 | VARCHAR(8) | 体验类型3 |
 
 ## Table:"experience_feature3_info"
 
