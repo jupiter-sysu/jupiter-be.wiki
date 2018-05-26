@@ -73,7 +73,7 @@
 | 字段名 | 数据类型 | 字段含义 |
 | :----- | :----- | :----- | 
 | city_experience_id | INT(9) | 城市旅游体验ID |
-| city_id | INT(9) | 国家ID |
+| city_id | INT(9) | 城市ID |
 | experience_id | INT(9) | 体验ID |
 | experience_feature3 | VARCHAR(8) | 体验类型3 |
 
