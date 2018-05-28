@@ -59,6 +59,13 @@
 | user_id | INT(9) | 评论作者的id信息 |
 | create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
 
+## Table:"country_info"
+
+| 字段名 | 数据类型 | 字段含义 |
+| :----- | :----- | :----- | 
+| country_id | INT(9) | 国家ID |
+| country_name | VARCHAR(255) | 国家名称 |
+
 ## Table:"city_info"
 
 | 字段名 | 数据类型 | 字段含义 |
@@ -66,7 +73,7 @@
 | city_id | INT(9) | 城市ID |
 | city_name | VARCHAR(255) | 城市名称 |
 | city_img | VARCHAR(255) | 城市图片的url链接信息 |
-| country_name | VARCHAR(255) | 城市所属国家的名称 |
+| country_id | VARCHAR(255) | 城市所属国家的id |
 
 ## Table:"city_experience_info"
 
