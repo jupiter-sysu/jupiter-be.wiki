@@ -89,5 +89,5 @@
 | 字段名 | 数据类型 | 字段含义 |
 | :----- | :----- | :----- | 
 | feature3_image_id | INT(9) | 体验类型ID |
-| feature3_image_name | VARCHAR(8) | 体验类型名称 |
+| feature3_image_name | VARCHAR(14) | 体验类型名称 |
 | cover_img | VARCHAR(255) | 体验类型对应的图片的url链接信息 |
