@@ -38,6 +38,8 @@
 | user_id | INT(9) | 作者的id信息 |
 | cover_img | VARCHAR(255) | 封面图片的url链接信息 |
 | create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
+| city_id | INT(9) | 城市ID |
+| feature3_image_id | INT(9) | 体验类型ID |
 
 ## Table:"experience_review_info"
 
