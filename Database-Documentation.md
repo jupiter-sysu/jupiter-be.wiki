@@ -11,9 +11,10 @@
 | user_id | INT(9) | 用户ID |
 | phone_num | VARCHAR(14) | 电话号码（含国际区号） |
 | user_name | VARCHAR(20) | 用户名|
-| crypted_password | VARCHAR(255) | 加密密码串，使用bcrypt加密 |
+| crypted_password | TEXT | 加密密码串，使用bcrypt加密 |
 | authority |  INT(1) | 用户权限 |
 | create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
+| profile_picture | VARCHAR(255) | 头像图片链接 |
 
 ## Table:"wechat_user_info"
 | 字段名 | 数据类型 | 字段含义 |
