@@ -94,3 +94,12 @@
 | feature3_image_id | INT(9) | 体验类型ID |
 | feature3_image_name | VARCHAR(14) | 体验类型名称 |
 | cover_img | VARCHAR(255) | 体验类型对应的图片的url链接信息 |
+
+## Table:"review_like_info"
+
+| 字段名 | 数据类型 | 字段含义 |
+| :----- | :----- | :----- | 
+| review_like_id | INT(9) | 点赞序列ID |
+| experience_review_id | VARCHAR(14) | 体验点评ID |
+| user_id | INT(9) | 用户ID |
+| create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
