@@ -98,7 +98,5 @@
 
 | 字段名 | 数据类型 | 字段含义 |
 | :----- | :----- | :----- | 
-| review_like_id | INT(9) | 点赞序列ID |
 | experience_review_id | VARCHAR(14) | 体验点评ID |
 | user_id | INT(9) | 用户ID |
-| create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
