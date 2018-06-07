@@ -48,10 +48,22 @@
 | experience_review_id | INT(9) | 体验点评ID |
 | experience_review_text | TEXT | 点评的内容 |
 | experience_id | INT(9) | 体验ID |
-| star_rank | INT(1) | 体验的星级 |
+| star_rank | ENUM | 体验的星级 |
 | like_num | INT(4) | 点赞人数 |
 | user_id | INT(9) | 点评作者的id信息 |
 | create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
+| feature1 | VARCHAR(16)| 特点1 |
+| feature2 | VARCHAR(16)| 特点2 |
+| feature3 | VARCHAR(16)| 特点3 |
+| photo1 | VARCHAR(255)| 图片1 |
+| photo2 | VARCHAR(255)| 图片2 |
+| photo3 | VARCHAR(255)| 图片3 |
+| photo4 | VARCHAR(255)| 图片4 |
+| photo5 | VARCHAR(255)| 图片5 |
+| photo6 | VARCHAR(255)| 图片6 |
+| photo7 | VARCHAR(255)| 图片7 |
+| photo8 | VARCHAR(255)| 图片8 |
+| photo9 | VARCHAR(255)| 图片9 |
 
 ## Table:"review_comment_info"
 
