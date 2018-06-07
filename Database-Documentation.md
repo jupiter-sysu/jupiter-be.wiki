@@ -48,6 +48,7 @@
 | experience_review_id | INT(9) | 体验点评ID |
 | experience_review_text | TEXT | 点评的内容 |
 | experience_id | INT(9) | 体验ID |
+| star_rank | INT(1) | 体验的星级 |
 | like_num | INT(4) | 点赞人数 |
 | user_id | INT(9) | 点评作者的id信息 |
 | create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
