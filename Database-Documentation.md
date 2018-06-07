@@ -50,6 +50,7 @@
 | experience_id | INT(9) | 体验ID |
 | star_rank | ENUM | 体验的星级 |
 | like_num | INT(4) | 点赞人数 |
+| comment_num| INT(4) | 评论数 |
 | user_id | INT(9) | 点评作者的id信息 |
 | create_at | DATETIME | 创建日期，格式：YYYY-MM-DD|
 | feature1 | VARCHAR(16)| 特点1 |
